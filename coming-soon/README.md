@@ -18,6 +18,9 @@ Eine einzige HTML-Datei: `dist/index.html`. Schriften, Bilder und Töne stecken 
 | Getippte Sätze | `const ZEILEN=` |
 | Mailadresse und Links | `<nav` |
 | Imprint und Datenschutzerklärung | `<dialog id="impressum"` |
+| Titel und Beschreibung für Google | `<title>` und `name="description"` |
+| Zeile mit den Leistungen | `class="angebot"` |
+| Strukturierte Daten (Studio, Person, Leistungen, Profile) | `application/ld+json` |
 | Farben | `:root{` |
 | Lautstärke und Dumpfheit im Hintergrund | `const HINTERGRUND=` |
 | Reihenfolge der Hintergrundszenen | `const SZENEN=` |
