@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Baut aus src/ die fertige Seite dist/index.html. Braucht nur Python 3, keine Pakete."""
+"""Baut aus src/ die fertige Seite in dist/. Braucht nur Python 3, keine Pakete."""
 import base64
 import json
 import re
+import shutil
 from pathlib import Path
 
 HIER = Path(__file__).resolve().parent
@@ -35,4 +36,7 @@ for marke, inhalt in teile.items():
 ziel = HIER / "dist" / "index.html"
 ziel.parent.mkdir(exist_ok=True)
 ziel.write_text(seite, encoding="utf-8")
+# Vorschaubild, Logo, robots.txt und sitemap.xml unverändert übernehmen
+for datei in sorted((SRC / "statisch").iterdir()):
+    shutil.copyfile(datei, ziel.parent / datei.name)
 print(f"{ziel.relative_to(HIER)}: {len(seite.encode()) // 1024} KB, {len(saetze)} Sätze, Schrift {mono}")

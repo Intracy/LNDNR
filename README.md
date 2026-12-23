@@ -13,7 +13,7 @@ Die beiden Ordner teilen sich keine Dateien. Am Portfolio lässt sich also arbei
 
 Beim Hoster wird genau ein Ordner als Ausgabeordner eingetragen:
 
-1. **Bis zum Start:** `coming-soon/dist`. Darin liegt nur `index.html`, ein Build-Schritt beim Hoster ist nicht nötig.
+1. **Bis zum Start:** `coming-soon/dist`. Darin liegen `index.html` und ein paar Dateien für Suchmaschinen und geteilte Links, ein Build-Schritt beim Hoster ist nicht nötig.
 2. **Zum Start:** der Ausgabeordner des Portfolios, zum Beispiel `portfolio/dist`.
 
 Zurück zum Platzhalter geht es genauso: wieder `coming-soon/dist` eintragen.

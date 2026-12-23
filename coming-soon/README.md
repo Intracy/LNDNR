@@ -1,9 +1,9 @@
 # Coming-Soon-Seite
 
-Eine einzige HTML-Datei: `dist/index.html`. Schriften, Bilder und Töne stecken darin, die Seite lädt nichts von anderen Servern, setzt keine Cookies und speichert nichts.
+Die Seite selbst ist eine einzige HTML-Datei: `dist/index.html`. Daneben liegen nur Dateien für Suchmaschinen und geteilte Links. Schriften, Bilder und Töne stecken darin, die Seite lädt nichts von anderen Servern, setzt keine Cookies und speichert nichts.
 
 **Ansehen:** `dist/index.html` im Browser öffnen.
-**Online stellen:** `dist/index.html` auf den Webspace laden.
+**Online stellen:** alle Dateien aus `dist/` in den Ordner `LNDNR` auf dem Strato-Webspace laden.
 
 ## Ändern
 
@@ -20,6 +20,7 @@ Eine einzige HTML-Datei: `dist/index.html`. Schriften, Bilder und Töne stecken 
 | Imprint und Datenschutzerklärung | `<dialog id="impressum"` |
 | Titel und Beschreibung für Google | `<title>` und `name="description"` |
 | Zeile mit den Leistungen | `class="angebot"` |
+| Vorschau beim Teilen (LinkedIn, WhatsApp) | `og:` |
 | Strukturierte Daten (Studio, Person, Leistungen, Profile) | `application/ld+json` |
 | Farben | `:root{` |
 | Lautstärke und Dumpfheit im Hintergrund | `const HINTERGRUND=` |
@@ -33,6 +34,7 @@ Zu den Sätzen: Der erste und der letzte müssen „Multimediale Wunderwaffe.“
 - `logo.json`: Umrisse des Logos für die Animation
 - `szenen/`: Bildreihen für Bühne, Code, Kamera und Regie. Workflow und Schnitt zeichnet die Seite selbst.
 - `klang.json`: Töne als MP3, erzeugt mit ElevenLabs
+- `statisch/`: Vorschaubild für geteilte Links, Logo, `robots.txt` und `sitemap.xml`. `build.py` kopiert sie nach `dist/`.
 - `schriften/`: Space Grotesk und Space Mono. Die `kurz`-Dateien enthalten nur die nötigen Zeichen. Braucht ein neuer Satz mehr, nimmt `build.py` von selbst die vollständige Space Mono.
 
 ## Vor dem Livegang
