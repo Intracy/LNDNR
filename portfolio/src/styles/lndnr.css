@@ -1,0 +1,21 @@
+/* LNDNR.studio: Schriften, Farben und Grundwerte. Quelle: Repository LNDNR-CI, tokens/lndnr.css */
+@font-face { font-family: "Space Grotesk"; font-weight: 300; font-display: swap; src: url("/schriften/space-grotesk-300.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 400; font-display: swap; src: url("/schriften/space-grotesk-400.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 500; font-display: swap; src: url("/schriften/space-grotesk-500.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 700; font-display: swap; src: url("/schriften/space-grotesk-700.woff2") format("woff2"); }
+@font-face { font-family: "Space Mono"; font-weight: 400; font-display: swap; src: url("/schriften/space-mono-400.woff2") format("woff2"); }
+
+:root {
+  /* Hauptfarben: rund 60 % Schwarz, 30 % Papier, höchstens 10 % Rot */
+  --ink: #0E0E10;      /* Regie-Schwarz */
+  --paper: #F4F2EE;    /* Papier */
+  --tally: #FF2A1F;    /* Tally-Rot, nur für Punkt, Balken und Buttons */
+
+  /* Nebenfarben */
+  --graphit: #1D1D21;
+  --stahl: #5E5E63;
+  --beton: #D9D7D2;
+
+  --schrift: "Space Grotesk", system-ui, sans-serif;
+  --schrift-mono: "Space Mono", ui-monospace, monospace;  /* nur Kommandozeile und technische Angaben */
+}
